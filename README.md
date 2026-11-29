@@ -1,9 +1,11 @@
 # Dr. ʻEtuate Cocker
 
-I’m a Professional Services Architect at Fortinet in New Zealand. Originally from Tonga, I studied Internet connectivity in the Pacific for my PhD in Computer Science. One question from that research still matters to me today: how can people on remote islands get reliable Internet access?
+I’m a Professional Services Architect at Fortinet in New Zealand. I help organisations design and deploy secure networks, with a focus on SD-WAN, secure access service edge (SASE) and security operations. I’ve earned Fortinet NSE 7 certifications in Secure Networking, SASE and Security Operations.
 
-My career has taken me from teaching at Cisco Networking Academies to leading network and security engineers at Spark New Zealand and managing consulting services at Exclusive Networks. As an APNIC Community Trainer, I teach network operators about Internet routing and IPv6 deployment.
+I’m originally from Tonga. For my PhD in Computer Science at the University of Auckland, I worked with Internet providers in the Cook Islands, Tuvalu and Niue to measure link performance and test ways to improve connections where bandwidth was limited and delays were long. That work still shapes what I teach as an APNIC Community Trainer: Internet routing, IPv6 deployment and routing security for Pacific network operators.
 
-I serve as a trustee of the New Zealand Network Operators’ Group (NZNOG). In 2017, I served as technical chair of the Pacific Islands Chapter of the Internet Society (PICISOC), and I’ve contributed to Internet policy discussions at ICANN meetings.
+Before joining Fortinet, I was Head of Engineering Services for Australia and New Zealand at Exclusive Networks. Earlier, I designed networks for government customers at Datacom, led a team of 23 network support engineers at Spark New Zealand and taught routing and security at Cisco Networking Academies.
 
-[Professional background](https://nz.linkedin.com/in/dr-etuate-cocker-01170330) · [APNIC trainer profile](https://academy.apnic.net/ko/profiles/etuate-cocker) · [PICISOC board biography](https://picisoc.org/board-business/2017-board-members/)
+I serve as a trustee of the New Zealand Network Operators’ Group (NZNOG). I also served as technical chair of the Pacific Islands Chapter of the Internet Society (PICISOC) in 2017 and have contributed to Internet policy discussions at ICANN.
+
+[Certifications on Credly](https://www.credly.com/users/etuate-cocker.2a3acdd1) · [Professional background](https://nz.linkedin.com/in/dr-etuate-cocker-01170330) · [APNIC trainer profile](https://academy.apnic.net/ko/profiles/etuate-cocker) · [PICISOC board biography](https://picisoc.org/board-business/2017-board-members/)
