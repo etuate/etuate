@@ -1,6 +1,10 @@
 # Dr. ʻEtuate Cocker
 
-I’m a Professional Services Architect at Fortinet in New Zealand. I help organisations design and deploy secure networks, with a focus on SD-WAN, secure access service edge (SASE) and security operations. I’ve earned Fortinet NSE 7 certifications in Secure Networking, SASE and Security Operations.
+I’m a Professional Services Architect at Fortinet in New Zealand. I hold multiple Fortinet certifications, including NSE 7 certifications in Secure Networking, SASE and Security Operations, as well as certifications from Cisco, Juniper and Check Point.
+
+I have more than five years of experience leading high-performing network security teams across Spark New Zealand, Datacom and Exclusive Networks. At Spark, I managed 23 network support engineers. At Datacom, I led a team of five professional services engineers who helped government customers design and deploy secure networks.
+
+As Head of Engineering Services for Australia and New Zealand at Exclusive Networks, I earned the APAC Trainer of the Year award and received recognition for my performance in Fortinet Technical Assistance Centre (TAC) support.
 
 I’m originally from Tonga. I earned a Bachelor of Science from the University of the South Pacific, a Master of Science in Internetworking from the University of Technology Sydney and a PhD in Computer Science from the University of Auckland. During my PhD, I took part as a researcher in an exchange between the University of Auckland and the Massachusetts Institute of Technology (MIT) in the United States.
 
