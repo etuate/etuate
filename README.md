@@ -1,6 +1,6 @@
 # Dr. ʻEtuate Cocker
 
-I’m a Professional Services Architect at Fortinet in New Zealand. I hold multiple Fortinet certifications, including NSE 7 certifications in Secure Networking, SASE and Security Operations, as well as certifications from Cisco, Juniper and Check Point.
+I’m a Professional Services Architect at Fortinet in New Zealand. My Fortinet certifications include NSE 7 credentials in Secure Networking, SASE, Cloud Security and Security Operations. I also hold certifications from Cisco, Juniper and Check Point.
 
 I have more than five years of experience leading high-performing network security teams across Spark New Zealand, Datacom and Exclusive Networks. At Spark, I managed 23 network support engineers. At Datacom, I led a team of five professional services engineers who helped government customers design and deploy secure networks.
 
