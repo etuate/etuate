@@ -1,6 +1,6 @@
 # Dr. ʻEtuate Cocker
 
-Dr. ʻEtuate Cocker is a Tongan network engineer, researcher and Professional Services Architect at Fortinet. Based in New Zealand, he works with enterprise customers and partners across New Zealand, Australia and the Pacific to design, deploy and operate secure networks. His areas of expertise include SD-WAN, secure access service edge (SASE) and security operations. He speaks Tongan and English.
+Originally from Tonga, Dr. ʻEtuate Cocker is an APNIC Community Trainer, a trustee of the New Zealand Network Operators’ Group (NZNOG), a researcher in Pacific Internet connectivity and a Professional Services Architect at Fortinet. Based in New Zealand, he works with enterprise customers and partners across New Zealand, Australia and the Pacific to design, deploy and operate secure networks. His areas of expertise include SD-WAN, secure access service edge (SASE) and security operations. He speaks Tongan and English.
 
 During his doctoral research, Dr. Cocker worked with Pacific network operators to measure satellite link performance and investigate how island communities could make better use of their existing Internet connections. He brings that experience to his teaching as an APNIC Community Trainer, helping engineers design, secure and maintain the networks their communities rely on.
 
