@@ -42,7 +42,7 @@ Dr. Cocker’s interest in ICANN began during his first year at the University o
 
 ## Publications
 
-- 2017 · [Topologies for the Provision of Network-Coded Services via Shared Satellite Channels](https://www.cs.auckland.ac.nz/~ugue001/publications.php) · SPACOMM, Venice
+- 2017 · [Topologies for the Provision of Network-Coded Services via Shared Satellite Channels](https://www.cs.auckland.ac.nz/~ugue001/publications.php) · SPACOMM, Venice, Italy · [Best Paper Award](https://www.iaria.org/conferences2017/AwardsSPACOMM17.html)
 - 2015 · [Quality trend measurement of long-distance VoIP communication via estimated mean opinion score](https://www.researchgate.net/publication/301932569_Quality_trend_measurement_of_long-distance_VoIP_communication_via_estimated_mean_opinion_score)
 - 2015 · [Can Network Coding Mitigate TCP-induced Queue Oscillation on Narrowband Satellite Links?](https://www.researchgate.net/publication/300141995_Can_Network_Coding_Mitigate_TCP-induced_Queue_Oscillation_on_Narrowband_Satellite_Links)
 - 2015 · [Can network coding bridge the digital divide in the Pacific?](https://www.researchgate.net/publication/308672078_Can_network_coding_bridge_the_digital_divide_in_the_Pacific) · [Article record](https://www.researchgate.net/publication/322886621_Can_network_coding_bridge_the_digital_divide_in_the_pacific)
